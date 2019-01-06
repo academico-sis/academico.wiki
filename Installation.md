@@ -3,6 +3,8 @@
 ## Requirements
 See https://laravel.com/docs/installation#server-requirements
 
+PHPUnit tests will, with the default config, require php-sqlite
+
 ## Installation steps
 git clone
 
