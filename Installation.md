@@ -1,11 +1,9 @@
 # Installation
 
 ## Requirements
+See https://laravel.com/docs/installation#server-requirements
 
-+ php-bcmath ?
-You will need php-mbstring
-
-
+## Installation steps
 git clone
 
 cd academico
