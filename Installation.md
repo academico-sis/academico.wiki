@@ -2,8 +2,8 @@
 
 ## Requirements
 
-+ php-bcmath
-+ Laravel requirements
++ php-bcmath ?
+You will need php-mbstring
 
 
 git clone
