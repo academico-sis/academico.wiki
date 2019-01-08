@@ -103,38 +103,3 @@ Idem for a student ?
 Self enrollment by students for the next cycle.
 
 Courses schedule display in courses list could be better.
-
-
-=== Questions for code audit
-
-(intro text).
-- young project. Explain what it does.
-- non-pro dev. Laravel. VueJS. Everything work and this is not my first project. But there are probably mistakes I make, or weaknesses in the code I write.
-- i need advice to improve my skills, and to improve the quality of this project.
-
-Github link.
-
-The code has been largely documented to help you understand what happens from the user perspective, even if you have not used the app yet: README file, comments preceding classes and methods.
-
-+ include DB schemas by "modules" : USERS, COURSES, HR, ENROLLMENTS. Maybe add comments beneath each table to explain what it does? Or hand-draw a mindmap with relationships between models :)
-
-Here are the points I am primarily interested in getting feedback on:
-
-- DATABASE STRUCTURE: are there any weaknesses in the structure of the database? Any recommendations to ensure integrity of the data?
-
-- CODE SECURITY: while not a sensible app, user data is manipulated and invoices are generated through the app. Mistakes can not be tolerated here. I need an assessment of how robust the enrollment and invoicing processes are. Also, I'd like to know how I can make the app more robust in general (reduce the probability for errors or bugs to occur, and/or better track them).
-
-- MAINTAINIBILITY: I don't want to turn the app into a large-scale system. I don't need to decouple the code from the framework. I chose Laravel with the idea of sticking to this framework in particular, so I don't mind using Eloquent within my models, and not using interfaces for instance. However, I need the code to be robust and easy to maintain. I need an assessment of how easy it is to contribute to the project (e.g. understand the code, and build a new module, or debug something in the future if a bug is discovered). Does the project enforce best practices with Laravel and PHP development in general? What could be done to improve the clarity and reliability of the code?
-
-- ACCURACY. The app generates reports, mainly based on the enrollments data. While everything has been working in my experience, I ned to ensure that the data generated in the reports will work as intented in any given situation allowed by the app. A close look at the tests written for this module is very important.
-
-- GENERAL SUGGESTIONS. You will likely have suggestions to improve the technical aspects of this application. I have many features in mind for further developpment ; but I'm interested in getting an assessment of the quality of the code written so far. If there are some parts that need to be restructured, I'd like to do it before letting the application grow any further (which will make any structural changes more difficult).
-
-
-Selection criteria
-
- - show me the projects you have worked on. Explain how you work: what is important for you when you code, how do you keep your code well structured, etc. What is your experience with Laravel? With VueJS?
-
- - estimate of how you will use the time allowed by the budget.
-
- - 
