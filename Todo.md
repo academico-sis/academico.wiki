@@ -11,8 +11,6 @@ EVALUATION MODULE
  - MEDIUM - Add skills evaluation screen
  - EASY - Add course result screen
 
-Make student details editable from student details + associated contact data.
-
 Attach comments to a student : peda + adm.
 
 Show enrollment -> bug. but works from pendings view.
