@@ -1,15 +1,15 @@
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
-======================== NOW ======================================
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
+======================== NOW =======================
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
 
-Feature tests to write from the UI
+Feature tests (browser?)
  - create a course
  - edit classes schedule: add and remove events.
 
 EVALUATION MODULE
- - MEDIUM - Add skills <-> course association screen
- - MEDIUM - Add skills evaluation screen
- - EASY - Add course result screen
+ - Add skills <-> course association screen
+ - Add skills evaluation screen
+ - Add course result screen
 
 Attach comments to a student : peda + adm.
 
