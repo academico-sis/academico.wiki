@@ -11,8 +11,6 @@ EVALUATION MODULE
  - Add skills evaluation screen
  - Add course result screen
 
-Attach pedagogic comments to a student
-
 Make course result editable + polish UI + monitor results per period / course / etc.
 
 Print or export the student roaster.
@@ -66,6 +64,8 @@ Course details -> use Backpack views ? StudentsCRUD with a scope to select only 
 - calendars
 - reports (watch Laracasts first). Check laracharts package.
 
+
+
 +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
 ======================== THEN / BETA ===============================
 +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
@@ -73,6 +73,8 @@ Enable bug tracker
 Exceptions management.
 Feature Comparison with current version. Make sure that nothing will be missing.
 Add queue system / cache / etc. (optimizing)
+Improve comments modals on student details view (do not reload the whole page)
+
 
 === clean data
 
