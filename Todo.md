@@ -13,8 +13,6 @@ EVALUATION MODULE
 
 Attach comments to a student : peda + adm.
 
-Show enrollment -> bug. but works from pendings view.
-
 Make course result editable + polish UI + monitor results per period / course / etc.
 
 Print or export the student roaster.
