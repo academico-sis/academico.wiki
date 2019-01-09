@@ -25,6 +25,8 @@ Tunnel d'inscription dans un cours
 
 Tunnel de création d'utilisateur.
 
+allow to add a new contact data from the student details view.
+
 - attendance:
     - view from the course list.
     - monitor
