@@ -13,8 +13,6 @@ EVALUATION MODULE
 
 Make course result editable + polish UI + monitor results per period / course / etc.
 
-Print or export the student roaster.
-
 Display a monitoring view of last adm comments
 
 Tunnel d'inscription dans un cours
