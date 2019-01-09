@@ -11,7 +11,7 @@ EVALUATION MODULE
  - Add skills evaluation screen
  - Add course result screen
 
-Attach comments to a student : peda + adm.
+Attach pedagogic comments to a student
 
 Make course result editable + polish UI + monitor results per period / course / etc.
 
