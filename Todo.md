@@ -90,4 +90,4 @@ Self enrollment by students for the next cycle.
 
 Courses schedule display in courses list could be better.
 
-Usefulness of the general peda comments ?
+Usefulness of the general peda comments ? Switch to a tag system instead
