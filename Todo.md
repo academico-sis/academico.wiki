@@ -1,9 +1,5 @@
 # NOW
 
-Feature tests (browser?)
- - create a course
- - edit classes schedule: add and remove events.
-
 EVALUATION MODULE
  - Add skills <-> course association screen
  - Add skills evaluation screen
@@ -11,16 +7,12 @@ EVALUATION MODULE
 
 Make course result editable + polish UI + monitor results per period / course / etc.
 
-Display a monitoring view of last adm comments
-
 Tunnel d'inscription dans un cours
 - period selection to view available courses
 
 Tunnel de création d'utilisateur.
 
-- attendance:
-    - view from the course list.
-    - monitor
+- attendance monitoring
 
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
@@ -34,10 +26,10 @@ course creation / update
  - add capability to delete the room, teacher or evaluation associated to course
 
 
-- accentuated caracters are not rendered by the default font (change it?)
+- accentuated characters are not rendered by the default font (change it?)
 - on student details, show course info (room, etc) when hovering?
 - check that all types of comments are displayed somewhere
-- remove quantities. If an item is added twice, add it twice (is it possible ?)
+- remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
 - translate all models
 - grades edit screen needs refactor. Allow to add grade types.
 - Allow to add phone numbers upon register + when creating a new userdata
@@ -45,6 +37,10 @@ course creation / update
 
 
 # THEN
+
+Feature tests (browser?)
+ - create a course
+ - edit classes schedule: add and remove events.
 
 - HR management
 - calendars
