@@ -35,9 +35,11 @@ course creation / update
 
 # THEN
 
-Feature tests (browser?)
+Endpoint testing
  - create a course
  - edit classes schedule: add and remove events.
+ - enrollment and invoicing process
+
 
 - HR management
 - calendars
