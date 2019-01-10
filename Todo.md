@@ -5,7 +5,9 @@ EVALUATION MODULE
  - Add skills evaluation screen
  - Add course result screen
 
-Make course result editable + polish UI + monitor results per period / course / etc.
+Make course result editable + polish UI
+
+Results Monitoring : filter by period
 
 Tunnel d'inscription dans un cours
 - period selection to view available courses
