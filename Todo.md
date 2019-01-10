@@ -18,11 +18,11 @@ Review permissions in views + methods. Call permissions from controllers everywh
 Re-enable and finish FK constraints. Review original data so that all migrations pass.
 
 Security : VALIDATE INPUTS ! 
-heck all routes + protect them. Move everything under the same prefix.
+
+Check all routes + protect them. Move everything under the same prefix.
 
 course creation / update
  - add course override store method with child courses creation process (loop).
- - autocomplete for name, price, hours fields...
  - add capability to delete the room, teacher or evaluation associated to course
 
 
@@ -55,6 +55,8 @@ Exceptions management.
 Feature Comparison with current version. Make sure that nothing will be missing.
 Add queue system / cache / etc. (optimizing)
 Improve comments modals on student details view (do not reload the whole page)
+
+Autocomplete for name, price, hours fields... when creating a new course
 
 
 === clean data
