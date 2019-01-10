@@ -20,7 +20,8 @@ Review permissions in views + methods. Call permissions from controllers everywh
 
 Re-enable and finish FK constraints. Review original data so that all migrations pass.
 
-Security : VALIDATE INPUTS ! Check all routes + protect them.
+Security : VALIDATE INPUTS ! 
+heck all routes + protect them. Move everything under the same prefix.
 
 course creation / update
  - add course override store method with child courses creation process (loop).
