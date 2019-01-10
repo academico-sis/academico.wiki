@@ -7,8 +7,7 @@ EVALUATION MODULE
 
 Results Monitoring : filter by period
 
-Tunnel d'inscription dans un cours
-- period selection to view available courses
+Remove products from enrollment / show them within the preinvoice view instead.
 
 Tunnel de création d'utilisateur.
 
