@@ -14,6 +14,7 @@ Make course result editable + polish UI + monitor results per period / course / 
 Display a monitoring view of last adm comments
 
 Tunnel d'inscription dans un cours
+- period selection to view available courses
 
 Tunnel de création d'utilisateur.
 
@@ -21,30 +22,23 @@ Tunnel de création d'utilisateur.
     - view from the course list.
     - monitor
 
-migrations : check that unicity constraints are respected.
-
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
 Re-enable and finish FK constraints. Review original data so that all migrations pass.
 
 Security : VALIDATE INPUTS ! Check all routes + protect them.
 
-course creation
+course creation / update
  - add course override store method with child courses creation process (loop).
  - autocomplete for name, price, hours fields...
  - add capability to delete the room, teacher or evaluation associated to course
 
-Course details -> use Backpack views ? StudentsCRUD with a scope to select only members of the course? Or create another RoasterCrudController ?
 
 - accentuated caracters are not rendered by the default font (change it?)
-- add period selection in enrollment screen
 - on student details, show course info (room, etc) when hovering?
-- on student details, show the type of relationship the other contacts represent to the student
-- tables responsive everywhere
-- differenciate adm comments and peda comments. Usefulness of the general peda comments ?
 - check that all types of comments are displayed somewhere
 - remove quantities. If an item is added twice, add it twice (is it possible ?)
-- some statuses stored in the DB are not translated... -> translate all models
+- translate all models
 - grades edit screen needs refactor. Allow to add grade types.
 - Allow to add phone numbers upon register + when creating a new userdata
 
@@ -69,8 +63,9 @@ Improve comments modals on student details view (do not reload the whole page)
 
 === clean data
 
-remove SIN NIVEL from levels (set null) and names
-Also remove - from names when nothing follows
+* remove SIN NIVEL from levels (set null) and names
+* Also remove - from names when nothing follows
+* ensure that unicity constraints are respected.
 
 
 === LATER
@@ -94,3 +89,5 @@ Idem for a student ?
 Self enrollment by students for the next cycle.
 
 Courses schedule display in courses list could be better.
+
+Usefulness of the general peda comments ?
