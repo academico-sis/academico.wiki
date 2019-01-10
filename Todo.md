@@ -25,8 +25,6 @@ course creation / update
  - add course override store method with child courses creation process (loop).
  - add capability to delete the room, teacher or evaluation associated to course
 
-
-- accentuated characters are not rendered by the default font (change it?)
 - on student details, show course info (room, etc) when hovering?
 - check that all types of comments are displayed somewhere
 - remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
