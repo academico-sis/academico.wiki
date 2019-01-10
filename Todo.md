@@ -1,6 +1,4 @@
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
-======================== NOW =======================
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
+# NOW
 
 Feature tests (browser?)
  - create a course
@@ -52,9 +50,7 @@ Course details -> use Backpack views ? StudentsCRUD with a scope to select only 
 
 
 
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
-======================== THEN ======================================
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
+# THEN
 
 - HR management
 - calendars
@@ -62,9 +58,8 @@ Course details -> use Backpack views ? StudentsCRUD with a scope to select only 
 
 
 
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
-======================== THEN / BETA ===============================
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
+# THEN
+
 Enable bug tracker
 Exceptions management.
 Feature Comparison with current version. Make sure that nothing will be missing.
