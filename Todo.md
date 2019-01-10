@@ -30,7 +30,7 @@ course creation / update
 - remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
 - grades edit screen needs refactor. Allow to add grade types.
 - Allow to add phone numbers upon register + when creating a new userdata
-
+- translate models names (CRUD)
 
 
 # THEN
