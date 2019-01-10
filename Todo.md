@@ -28,7 +28,6 @@ course creation / update
 - on student details, show course info (room, etc) when hovering?
 - check that all types of comments are displayed somewhere
 - remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
-- translate all models
 - grades edit screen needs refactor. Allow to add grade types.
 - Allow to add phone numbers upon register + when creating a new userdata
 
