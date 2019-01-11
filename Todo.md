@@ -13,8 +13,6 @@ Re-enable and finish FK constraints. Review original data so that all migrations
 
 Security : VALIDATE INPUTS ! 
 
-Check all routes + protect them. Move everything under the same prefix.
-
 course creation / update
  - add course override store method with child courses creation process (loop).
  - add capability to delete the room, teacher or evaluation associated to course
