@@ -7,7 +7,7 @@ EVALUATION MODULE
 
 Results Monitoring : filter by period
 
-Tunnel de création d'utilisateur.
+Student edit: phone number.
 
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
