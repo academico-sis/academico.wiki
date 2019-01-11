@@ -7,8 +7,6 @@ EVALUATION MODULE
 
 Results Monitoring : filter by period
 
-Remove products from enrollment / show them within the preinvoice view instead.
-
 Tunnel de création d'utilisateur.
 
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
@@ -23,7 +21,6 @@ course creation / update
  - add course override store method with child courses creation process (loop).
  - add capability to delete the room, teacher or evaluation associated to course
 
-- on student details, show course info (room, etc) when hovering?
 - check that all types of comments are displayed somewhere
 - remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
 - grades edit screen needs refactor. Allow to add grade types.
