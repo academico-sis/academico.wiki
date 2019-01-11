@@ -11,8 +11,6 @@ Remove products from enrollment / show them within the preinvoice view instead.
 
 Tunnel de création d'utilisateur.
 
-- attendance monitoring
-
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
 Re-enable and finish FK constraints. Review original data so that all migrations pass.
@@ -45,6 +43,7 @@ Endpoint testing
 - calendars
 - reports (watch Laracasts first). Check laracharts package.
 
+- attendance: emails to teachers and parents
 
 
 # THEN
