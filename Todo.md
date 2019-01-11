@@ -7,8 +7,6 @@ EVALUATION MODULE
 
 Results Monitoring : filter by period
 
-Student edit: phone number.
-
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
 Re-enable and finish FK constraints. Review original data so that all migrations pass.
@@ -43,6 +41,8 @@ Endpoint testing
 - attendance: emails to teachers and parents
 
 
+
+
 # THEN
 
 Enable bug tracker
@@ -52,6 +52,7 @@ Add queue system / cache / etc. (optimizing)
 Improve comments modals on student details view (do not reload the whole page)
 
 Autocomplete for name, price, hours fields... when creating a new course
+Edit or add phone numbers for students and additional contacts
 
 
 === clean data
