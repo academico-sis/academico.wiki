@@ -5,7 +5,7 @@ EVALUATION MODULE
  - Add skills evaluation screen
  - Add course result screen
 
-Results Monitoring : filter by period
+[get help] Results Monitoring : filter by period
 
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
@@ -13,23 +13,21 @@ Re-enable and finish FK constraints. Review original data so that all migrations
 
 Security : VALIDATE INPUTS ! 
 
-course creation / update
- - add course override store method with child courses creation process (loop).
- - add capability to delete the room, teacher or evaluation associated to course
-
 - check that all types of comments are displayed somewhere
 - remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
 - grades edit screen needs refactor. Allow to add grade types.
-- Allow to add phone numbers upon register + when creating a new userdata
 - translate models names (CRUD)
 
-
-# THEN
 
 Endpoint testing
  - create a course
  - edit classes schedule: add and remove events.
  - enrollment and invoicing process
+
+
+# THEN
+
+
 
 
 - HR management
@@ -83,3 +81,5 @@ Self enrollment by students for the next cycle.
 Courses schedule display in courses list could be better.
 
 Usefulness of the general peda comments ? Switch to a tag system instead
+
+Option to create child courses directly when creating a new course.
