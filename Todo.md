@@ -1,9 +1,7 @@
 # NOW
 
-EVALUATION MODULE
- - Add skills <-> course association screen
- - Add skills evaluation screen
- - Add course result screen
+Skills evaluation screen
+Course result in skills + grade edit screens.
 
 [get help] Results Monitoring : filter by period
 
