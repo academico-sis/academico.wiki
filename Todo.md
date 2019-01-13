@@ -1,6 +1,7 @@
 # NOW
 
-Skills evaluation screen
+[debug] Skills evaluation screen
+
 Course result in skills + grade edit screens.
 
 [get help] Results Monitoring : filter by period
