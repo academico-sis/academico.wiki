@@ -1,7 +1,5 @@
 # NOW
 
-[get help] Results Monitoring : filter by period
-
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
 Re-enable and finish FK constraints. Review original data so that all migrations pass.
@@ -20,6 +18,8 @@ Endpoint testing
 
 
 # THEN
+
+[get help] Results Monitoring : filter by period
 
 * HR management
 * calendars
