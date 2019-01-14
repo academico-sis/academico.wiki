@@ -1,7 +1,5 @@
 # NOW
 
-Course result in skills + grade edit screens.
-
 [get help] Results Monitoring : filter by period
 
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
@@ -12,8 +10,7 @@ Security : VALIDATE INPUTS !
 
 - check that all types of comments are displayed somewhere
 - remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
-- grades edit screen needs refactor. Allow to add grade types.
-- translate models names (CRUD)
+- translate models names (CRUD). Vue...
 
 
 Endpoint testing
@@ -24,15 +21,11 @@ Endpoint testing
 
 # THEN
 
-
-
-
-- HR management
-- calendars
-- reports (watch Laracasts first). Check laracharts package.
-
-- attendance: emails to teachers and parents
-
+* HR management
+* calendars
+* reports (watch Laracasts first). Check laracharts package.
+* attendance: emails to teachers and parents
+* refresh grades edit screen: edit grade types + course result
 
 
 
@@ -43,7 +36,6 @@ Exceptions management.
 Feature Comparison with current version. Make sure that nothing will be missing.
 Add queue system / cache / etc. (optimizing)
 Improve comments modals on student details view (do not reload the whole page)
-
 Autocomplete for name, price, hours fields... when creating a new course
 Edit or add phone numbers for students and additional contacts
 
