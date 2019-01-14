@@ -2,8 +2,6 @@
 
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
-Re-enable and finish FK constraints. Review original data so that all migrations pass.
-
 Security : VALIDATE INPUTS ! 
 
 - check that all types of comments are displayed somewhere
@@ -44,7 +42,6 @@ Edit or add phone numbers for students and additional contacts
 
 * remove SIN NIVEL from levels (set null) and names
 * Also remove - from names when nothing follows
-* ensure that unicity constraints are respected.
 
 
 === LATER
