@@ -1,13 +1,10 @@
 # NOW
 
-Security : VALIDATE INPUTS ! 
+- Security : VALIDATE INPUTS ! 
 
 - check that all types of comments are displayed somewhere
 - remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
-
-Endpoint testing
- - edit classes schedule: add and remove events.
- - enrollment and invoicing process
+- refactor enrollment and invoicing process
 
 
 # THEN
