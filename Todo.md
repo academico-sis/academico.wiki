@@ -3,7 +3,7 @@
 - Security : VALIDATE INPUTS ! 
 
 - check that all types of comments are displayed somewhere
-- remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
+
 - check enrollment and invoicing process with child courses
 
 
