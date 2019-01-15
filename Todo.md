@@ -20,9 +20,7 @@ Review permissions in views + methods. Call permissions from controllers everywh
 * refresh grades edit screen: edit grade types + course result
 
 * Spanish translation
-* Tests
-- create a course
-- 
+* Add missing tests
 
 
 # THEN
