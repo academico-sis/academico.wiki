@@ -5,8 +5,6 @@ Security : VALIDATE INPUTS !
 - check that all types of comments are displayed somewhere
 - remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
 
-Finish all translations
-
 Endpoint testing
  - create a course
  - edit classes schedule: add and remove events.
@@ -25,7 +23,7 @@ Review permissions in views + methods. Call permissions from controllers everywh
 * attendance: emails to teachers and parents
 * refresh grades edit screen: edit grade types + course result
 
-
+* Spanish translation
 
 # THEN
 
