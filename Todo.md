@@ -6,7 +6,6 @@ Security : VALIDATE INPUTS !
 - remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
 
 Endpoint testing
- - create a course
  - edit classes schedule: add and remove events.
  - enrollment and invoicing process
 
@@ -24,6 +23,10 @@ Review permissions in views + methods. Call permissions from controllers everywh
 * refresh grades edit screen: edit grade types + course result
 
 * Spanish translation
+* Tests
+- create a course
+- 
+
 
 # THEN
 
