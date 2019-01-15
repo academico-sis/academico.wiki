@@ -4,7 +4,7 @@
 
 - check that all types of comments are displayed somewhere
 - remove quantities in cart. If an item is added twice, add it twice (is it possible ?)
-- refactor enrollment and invoicing process
+- check enrollment and invoicing process with child courses
 
 
 # THEN
