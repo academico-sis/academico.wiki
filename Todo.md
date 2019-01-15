@@ -1,7 +1,5 @@
 # NOW
 
-Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
-
 Security : VALIDATE INPUTS ! 
 
 - check that all types of comments are displayed somewhere
@@ -18,6 +16,8 @@ Endpoint testing
 # THEN
 
 [get help] Results Monitoring : filter by period
+
+Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
 * HR management
 * calendars
