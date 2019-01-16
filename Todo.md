@@ -11,6 +11,7 @@ Review permissions in views + methods. Call permissions from controllers everywh
 * Spanish translation
 * Add missing tests
 * Review every UX screen
+* Write doc
 
 
 # THEN
