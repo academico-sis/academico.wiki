@@ -1,10 +1,6 @@
-- check that all types of comments are displayed somewhere
-
-- check enrollment and invoicing process with child courses
+Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
 [get help] Results Monitoring : filter by period
-
-Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
 * HR management
 * calendars
@@ -14,24 +10,20 @@ Review permissions in views + methods. Call permissions from controllers everywh
 
 * Spanish translation
 * Add missing tests
+* Review every UX screen
 
 
 # THEN
 
-Enable bug tracker
-Exceptions management.
-Feature Comparison with current version. Make sure that nothing will be missing.
-Add queue system / cache / etc. (optimizing)
-Improve comments modals on student details view (do not reload the whole page)
-Autocomplete for name, price, hours fields... when creating a new course
-Edit or add phone numbers for students and additional contacts
-
-
-=== clean data
-
-* remove SIN NIVEL from levels (set null) and names
-* Also remove - from names when nothing follows
-
+* Enable bug tracker
+* Exceptions management.
+* Feature Comparison with current version. Make sure that nothing will be missing.
+* Add queue system / cache / etc. (optimizing)
+* Improve comments modals on student details view (do not reload the whole page)
+* Autocomplete for name, price, hours fields... when creating a new course
+* Edit or add phone numbers for students and additional contacts
+* Clean data: remove SIN NIVEL from levels (set null) and names; remove - from names when nothing follows
+* v1
 
 === LATER
 - institutions
