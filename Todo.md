@@ -1,11 +1,6 @@
-# NOW
-
 - check that all types of comments are displayed somewhere
 
 - check enrollment and invoicing process with child courses
-
-
-# THEN
 
 [get help] Results Monitoring : filter by period
 
