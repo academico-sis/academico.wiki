@@ -11,7 +11,7 @@
 
 === thoughts / maybe / later
 
-* Is enrollment status necessary? We could simply check if an invoice exists... Also, it will be necessary to add a table enrollment_preinvoice so that one preinvoice can refer to several different enrollments.
+* Is enrollment status necessary? We could simply check if an invoice exists...
 
 * History of an enrollment -> log actions to display on the enrollment details page. Idem for a student ?
 
