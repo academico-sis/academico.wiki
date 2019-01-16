@@ -22,3 +22,7 @@
 * Usefulness of the general peda comments ? Switch to a tag system instead
 
 * Option to create child courses directly when creating a new course.
+
+* Is it useful to store the cart in the DB? Why not in the session?
+
+* How to deal with installments / partial payments?
