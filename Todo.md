@@ -3,7 +3,7 @@
 * Add missing tests
 * Review every UX screen
 * Write doc
-* Feature Comparison with current version.
+* Feature check / code migration status
 
 * HR management
 * calendars
