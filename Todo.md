@@ -1,5 +1,4 @@
-Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
-
+* Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 * HR management
 * calendars
 * reports.
