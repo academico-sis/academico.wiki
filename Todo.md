@@ -13,7 +13,8 @@
 * attendance: emails to teachers and parents
 * HR management
 * calendars
-* reports.
+* reports
+* mailerlite sync
 * teacher dashboard
 * Spanish translation
 * Enable bug tracker
