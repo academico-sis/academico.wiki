@@ -2,11 +2,10 @@
 
 * Add missing tests: attendance monitoring / comments / link a skill to a course / assess a student's skill / enroll a student (view available courses) / attach invoice number to preinvoice
 
-* Review every UX screen
-
 * Write doc
 
 * Feature check / code migration status
+
 * add issues from Gitlab
 
 +-+-+-
