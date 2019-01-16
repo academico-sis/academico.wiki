@@ -16,11 +16,4 @@
 * Clean data: remove SIN NIVEL from levels (set null) and names; remove - from names when nothing follows
 * v1
 
-
-# THEN (issues)
-* Add queue system / cache / etc. (optimizing)
-* Improve comments modals on student details view (do not reload the whole page)
-* Autocomplete for name, price, hours fields... when creating a new course
-* Edit or add phone numbers for students and additional contacts
-* Results Monitoring : filter by period
 * add issues from Gitlab
