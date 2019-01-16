@@ -1,16 +1,18 @@
-* Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
-* HR management
-* calendars
-* reports.
 * attendance: emails to teachers and parents
 * refresh grades edit screen: edit grade types + course result
-* Spanish translation
 * Add missing tests
 * Review every UX screen
 * Write doc
+* Feature Comparison with current version.
+
+* HR management
+* calendars
+* reports.
+
+* Spanish translation
 * Enable bug tracker
 * Exceptions management.
-* Feature Comparison with current version.
+
 * Clean data: remove SIN NIVEL from levels (set null) and names; remove - from names when nothing follows
 * v1
 
