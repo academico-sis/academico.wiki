@@ -1,30 +1,28 @@
 Review permissions in views + methods. Call permissions from controllers everywhere. Edit method available even when the button is hidden -> not good.
 
-[get help] Results Monitoring : filter by period
-
 * HR management
 * calendars
-* reports (watch Laracasts first). Check laracharts package.
+* reports.
 * attendance: emails to teachers and parents
 * refresh grades edit screen: edit grade types + course result
-
 * Spanish translation
 * Add missing tests
 * Review every UX screen
 * Write doc
-
-
-# THEN
-
 * Enable bug tracker
 * Exceptions management.
-* Feature Comparison with current version. Make sure that nothing will be missing.
+* Feature Comparison with current version.
+* Clean data: remove SIN NIVEL from levels (set null) and names; remove - from names when nothing follows
+* v1
+
+
+# THEN (issues)
 * Add queue system / cache / etc. (optimizing)
 * Improve comments modals on student details view (do not reload the whole page)
 * Autocomplete for name, price, hours fields... when creating a new course
 * Edit or add phone numbers for students and additional contacts
-* Clean data: remove SIN NIVEL from levels (set null) and names; remove - from names when nothing follows
-* v1
+* Results Monitoring : filter by period
+* add issues from Gitlab
 
 === LATER
 - institutions
@@ -38,16 +36,14 @@ Review permissions in views + methods. Call permissions from controllers everywh
 
 === thoughts / maybe / later
 
-Is enrollment status necessary? We could simply check if an invoice exists...
-Also, it will be necessary to add a table enrollment_preinvoice so that one preinvoice can refer to several different enrollments.
+* Is enrollment status necessary? We could simply check if an invoice exists... Also, it will be necessary to add a table enrollment_preinvoice so that one preinvoice can refer to several different enrollments.
 
-History of an enrollment -> log actions to display on the enrollment details page.
-Idem for a student ?
+* History of an enrollment -> log actions to display on the enrollment details page. Idem for a student ?
 
-Self enrollment by students for the next cycle.
+* Self enrollment by students for the next cycle.
 
-Courses schedule display in courses list could be better.
+* Courses schedule display in courses list could be better.
 
-Usefulness of the general peda comments ? Switch to a tag system instead
+* Usefulness of the general peda comments ? Switch to a tag system instead
 
-Option to create child courses directly when creating a new course.
+* Option to create child courses directly when creating a new course.
