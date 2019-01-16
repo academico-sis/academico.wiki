@@ -8,5 +8,6 @@ Academico is a school management application.
 * Reports: number of enrollments, etc.
 
 ## Technical overview
+The application largely relies on Backpack for Laravel. All users are authenticated via the same login mechanism. The application relies on roles and permissions to redirect the user to the functionalities they have access to. This allows the same user to be a student in one course, and the teacher in another.
 
 ## Installation
