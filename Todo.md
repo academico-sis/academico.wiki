@@ -1,7 +1,5 @@
 # NOW
 
-- Security : VALIDATE INPUTS ! 
-
 - check that all types of comments are displayed somewhere
 
 - check enrollment and invoicing process with child courses
