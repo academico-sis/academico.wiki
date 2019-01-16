@@ -26,3 +26,5 @@
 * Is it useful to store the cart in the DB? Why not in the session?
 
 * How to deal with installments / partial payments?
+
+* Test Odoo link
