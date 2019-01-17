@@ -18,4 +18,5 @@
 * Enable bug tracker
 * Exceptions management.
 * Logs
+* Improve enrollment / available courses list (filters)
 * v1
