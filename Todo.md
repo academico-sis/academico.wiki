@@ -11,7 +11,7 @@
 * attendance: emails to teachers and parents
 * HR management
 * calendars
-* reports
+* reports. Count internal and add manual external + exams
 * mailerlite sync
 * teacher dashboard
 * Spanish translation
