@@ -17,5 +17,6 @@
 * Spanish translation
 * Enable bug tracker
 * Exceptions management.
+* Logs
 * Clean data: remove SIN NIVEL from levels (set null) and names; remove - from names when nothing follows
 * v1
