@@ -7,6 +7,7 @@
 - add books to course
 - discounts management
 - clients / leads management
+- partial payments / installments
 
 
 === thoughts / maybe / later
