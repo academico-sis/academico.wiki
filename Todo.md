@@ -1,5 +1,3 @@
-* refresh grades edit screen: edit grade types + course result
-
 * Add missing tests: attendance monitoring / comments / link a skill to a course / assess a student's skill / enroll a student (view available courses) / attach invoice number to preinvoice
 
 * Write doc
