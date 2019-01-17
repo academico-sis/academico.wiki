@@ -17,6 +17,7 @@
 * Spanish translation
 * Enable bug tracker
 * Exceptions management.
+* Moodle login
 * Logs
 * Improve enrollment / available courses list (filters)
 * v1
