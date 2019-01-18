@@ -3,7 +3,7 @@
 * migrate Gitlab issues
 * attendance: emails to teachers and parents
 * HR management
-* calendars
+* calendars (scheduler)
 * reports. Count internal and add manual external + exams
 * mailerlite sync
 * Spanish translation
