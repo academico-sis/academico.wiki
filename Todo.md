@@ -1,4 +1,4 @@
-* Add missing tests: comments / link a skill to a course / assess a student's skill / enroll a student (view available courses) / attach invoice number to preinvoice
+* Add missing tests: link a skill to a course / assess a student's skill / enroll a student (view available courses) / attach invoice number to preinvoice
 * Write doc
 * migrate Gitlab issues
 
