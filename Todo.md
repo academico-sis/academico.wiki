@@ -6,7 +6,6 @@
 * calendars
 * reports. Count internal and add manual external + exams
 * mailerlite sync
-* teacher dashboard
 * Spanish translation
 * Enable bug tracker
 * Exceptions management.
