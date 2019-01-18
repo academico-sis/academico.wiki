@@ -1,4 +1,4 @@
-* Add missing tests: enroll a student (view available courses) / attach invoice number to preinvoice
+* Add missing tests: attach invoice number to preinvoice
 * Write doc
 * migrate Gitlab issues
 
@@ -15,5 +15,5 @@
 * Exceptions management.
 * Moodle login
 * Logs
-* Improve enrollment / available courses list (filters)
+* Improve enrollment / available courses list (filters) + write tests
 * v1
