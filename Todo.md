@@ -1,9 +1,6 @@
 * Add missing tests: attach invoice number to preinvoice
 * Write doc
 * migrate Gitlab issues
-
-+-+-+-
-
 * attendance: emails to teachers and parents
 * HR management
 * calendars
