@@ -9,6 +9,8 @@
 - clients / leads management
 - partial payments / installments
 
+- scheduled tasks monitoring (last execution date)
+
 
 === thoughts / maybe / later
 
