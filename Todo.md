@@ -1,14 +1,13 @@
-* Add missing tests: attach invoice number to preinvoice
-* Write doc
-* migrate Gitlab issues
-* attendance: emails to teachers and parents
 * HR management
 * reports. Count internal and add manual external + exams
-* mailerlite sync
 * Spanish translation
-* Enable bug tracker
-* Exceptions management.
-* Moodle login
 * Logs
+* Enable bug tracker
+* Moodle login
+* Translate all emails
 * Improve enrollment / available courses list (filters) + write tests
+* migrate Gitlab issues
 * v1
+
+* mailerlite sync
+* scheduled tasks monitoring (last execution date)
