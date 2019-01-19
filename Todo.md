@@ -10,4 +10,3 @@
 * v1
 
 * mailerlite sync
-* scheduled tasks monitoring (last execution date)
