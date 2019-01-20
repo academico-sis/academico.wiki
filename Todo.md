@@ -3,7 +3,7 @@
 * clean and reorganize models and controllers
 * hightlight methods to optimize
 
-
+## Then
 * reports. Count internal and add manual external + exams (import afc2 tables)
 * Spanish translation
 * Logs
@@ -13,6 +13,8 @@
 * Improve enrollment / available courses list (filters) + write tests
 * migrate Gitlab issues
 * v1
+
+## Then
 
 * mailerlite sync
 * manage leaves (show on calendar, update events, etc)
