@@ -1,13 +1,12 @@
 
 === LATER
-- institutions
-- professions
+- institutions / professions (import afc2 tables)
 - external courses creation
 - resources planification assistant
 - add books to course
-- discounts management
-- clients / leads management
-- partial payments / installments
+- discounts management -> import afc2 tables (beneficiario)
+- clients / leads management -> import afc2 lead_types table
+- partial payments / installments -> import afc2 table !
 
 - scheduled tasks monitoring (last execution date)
 
