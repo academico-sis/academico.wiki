@@ -1,4 +1,3 @@
-* HR management
 * reports. Count internal and add manual external + exams (import afc2 tables)
 * Spanish translation
 * Logs
@@ -10,3 +9,5 @@
 * v1
 
 * mailerlite sync
+* manage leaves (show on calendar, update events, etc)
+* show "orphan" events in calendar / dashboard
