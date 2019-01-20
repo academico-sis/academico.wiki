@@ -1,3 +1,9 @@
+## Before audit
+* tests...
+* clean and reorganize models and controllers
+* hightlight methods to optimize
+
+
 * reports. Count internal and add manual external + exams (import afc2 tables)
 * Spanish translation
 * Logs
