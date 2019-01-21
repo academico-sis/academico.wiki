@@ -23,8 +23,11 @@
 - clients / leads management -> import afc2 lead_types table
 - partial payments / installments -> import afc2 table !
 - scheduled tasks monitoring (last execution date)
+- Option to create child courses directly when creating a new course.
+- Odoo link
 
-## Maybe/later
+
+## Maybe
 
 * Is enrollment status necessary? We could simply check if an invoice exists...
 
@@ -36,10 +39,6 @@
 
 * Usefulness of the general peda comments ? Switch to a tag system instead
 
-* Option to create child courses directly when creating a new course.
-
 * Is it useful to store the cart in the DB? Why not in the session?
 
 * How to deal with installments / partial payments?
-
-* Test Odoo link
