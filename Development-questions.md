@@ -11,7 +11,7 @@
 
 * I chose to use one single users table. However, I wonder if it would make more sense to have separate models: User, Teacher, Student.
 
-* A problem I am regularly facing is that my methods end up generating a high number of queries (see for instance the Attendance model). How can I optimize these methods?
+* OPTIMIZATION. A problem I am regularly facing is that my methods end up generating a high number of queries (see for instance the Attendance model). How could these methods be optimized?
 
 * Does it make sense to keep two separate controllers, for instance ResultController and ResultCrudController? In some cases all methods have been merged into one (CourseCrudController for instance, includes methods that go beyond the scope of Backpack/CRUD). Which approach is better?
 
