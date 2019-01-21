@@ -16,3 +16,5 @@
 * Does it make sense to keep two separate controllers, for instance ResultController and ResultCrudController? In some cases all methods have been merged into one (CourseCrudController for instance, includes methods that go beyond the scope of Backpack/CRUD). Which approach is better?
 
 * I'd like to filter the output of ResultCrudController by period. However, I don't know how to do this: the relationship between `Result` and `Period` is 3 levels deep: Result -> Enrollment -> Course -> Period.
+
+* TESTS. Even though many are still missing, are the existing tests relevant? In many cases it would make sense to test the UI; however errors occur (see for instance `CoursesTest.php`)
