@@ -2,9 +2,16 @@
 ## Campus
 This model is not yet fully used. We need it to make the difference between internal courses (ID=1) and external courses (ID=2).
 
-## Course
+## `Course` and `CourseTime`
 The course core information is defined through its relations with other models: a course belongs to a `campus`, a `level`, a teacher (`User`), a `room`, a `rhythm` and a `period`.
 
+A course also has relations to `CourseTime` an `Event` models. A `CourseTime` defines the day and hours of every class, which repeat through the course date span. `Event` models represent each class session.
+
+A course has many `Enrollment` models.
+
+A course may have a parent `Course`: this is used when a single course has several modules within the same period. For instance a course that covers levels 1 and 2 may be divided into two child courses (one for each level). In this case, we create models for each child courses (DB field `parent_course_id`), as well as a model for the parent course. Creating an enrollment in the parent course automatically creates enrollments in child courses.
+
+Finally, a course may have EvaluationType models attached to it (grades-based evaluation, skills-based evaluation, etc).
 
 # Course management models
 ## Attendance
