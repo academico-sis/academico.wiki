@@ -1,10 +1,12 @@
 # Course-related models
 
-## `Period`
-A period is, for instance, a trimester. It belongs to a year: this allows us to compute reports with annual totals.
+## `Period` and `Year`
+A period is, for instance, a trimester. It belongs to a `Year` model: this allows us to compute reports with totals for the whole year.
 
 ## `Campus` and `Room`
 This model is not yet fully used. We need it to make the difference between internal courses (ID=1) and external courses (ID=2).
+A campus has many `Room` models.
+
 ## `Course` and `CourseTime`
 The course core information is defined through its relations with other models: a course belongs to a `campus`, a `level`, a teacher (`User`), a `room`, a `rhythm` (= the course _category_) and a `period`.
 
@@ -26,6 +28,10 @@ A `Grade` model represents an individual grade obtained by a student. It belongs
 
 ## `GradeType`
 For instance: oral interaction, grammar, final exam, etc. A `GradeType` will be attached to a course. In this case, it will appear in the grades list, for the teacher to enter the grade of each student.
+
+## `Skill*` models
+In the situation of skill-based evaluation, we attach `Skill` models to the course. A `Skill` belongsTo a `SkillType` (very much like `Grade` <-> `GradeType`) and a `Level`.
+When assessing the students' performance, a SkillEvaluation model is created, which links the `Skill` to the `User`, and to a `SkillScale` model (for instance: "adquired", etc.)
 
 ## `Result`
 The `Result` model stores the final decision for an enrollment. It links a `ResultType` (passed, failed, etc) to an enrollment. A `Comment` model can be attached to the `Result` model.
@@ -68,7 +74,7 @@ The application counts the number of hours taught by each teacher, using the dat
 # The `User` model
 The User model represent students, teachers and admins alike. Roles and permissions allow us to filter users and to redirect them to the appropriate routes in the app.
 ## `UserData`
-A student may have additional contacts attached to their profile. Since we don't need these contacts to be full-fledged users, we store them in as `UserData` models.
+A student may have additional contacts attached to their profile. Since we don't need these contacts to be full-fledged users, we store them in as `UserData` models. A UserData model also has a UserDataRelationship, which is used to indicate whether the nature of the relationship between the student and the additional contact (e.g. family, work, etc)
 
 ## PhoneNumber
 A user may have several phone numbers. The same model is also used for additional contacts, which is the reason why we use a polymorphic relation in this model.
