@@ -1,9 +1,4 @@
-## Before audit
-* tests...
-* clean and reorganize models and controllers
-* hightlight methods to optimize
-
-### Questions
+# Questions
 
 * APP ORGANIZATION: namespaces, routes, DB structure, naming conventions...
 
