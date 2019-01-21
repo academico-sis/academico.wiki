@@ -1,4 +1,4 @@
-Academico is a school management application.
+Academico is a school management application, targeted at small schools. It has been developed for a language school.
 
 ## Main features
 * Course management: create courses, that can be assigned a teacher, a room, evaluation modalities.
@@ -8,6 +8,7 @@ Academico is a school management application.
 * Reports: number of enrollments, etc.
 
 ## Technical overview
-The application largely relies on Backpack for Laravel. All users are authenticated via the same login mechanism. The application relies on roles and permissions to redirect the user to the functionalities they have access to. This allows the same user to be a student in one course, and the teacher in another.
+The application largely relies on Backpack for Laravel. The user management is done by Backpack. We rely on roles and permissions to differentiate students and teachers, but all types of users are stored as `User` models. This would theoretically allow the same user to be a student in one course, and the teacher in another.
 
 ## Installation
+(todo)
