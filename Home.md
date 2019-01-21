@@ -10,5 +10,4 @@ Academico is a school management application, targeted at small schools. It has 
 ## Technical overview
 The application largely relies on Backpack for Laravel. The user management is done by Backpack. We rely on roles and permissions to differentiate students and teachers, but all types of users are stored as `User` models. This would theoretically allow the same user to be a student in one course, and the teacher in another.
 
-## Installation
-(todo)
+For an overview of the application structure, see https://github.com/laxsmi/academico/wiki/Models
