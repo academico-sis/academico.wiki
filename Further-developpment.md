@@ -1,5 +1,3 @@
-
-## Then
 * reports. Count internal and add manual external + exams (import afc2 tables)
 * Spanish translation
 * Logs
@@ -24,7 +22,6 @@
 - discounts management -> import afc2 tables (beneficiario)
 - clients / leads management -> import afc2 lead_types table
 - partial payments / installments -> import afc2 table !
-
 - scheduled tasks monitoring (last execution date)
 
 
