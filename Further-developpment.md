@@ -1,3 +1,4 @@
+## Now
 * reports. Count internal and add manual external + exams (import afc2 tables)
 * Spanish translation
 * Logs
@@ -9,12 +10,11 @@
 * v1
 
 ## Then
-
 * mailerlite sync
 * manage leaves (show on calendar, update events, etc)
 * show "orphan" events in calendar / dashboard
 
-=== LATER
+## LATER
 - institutions / professions (import afc2 tables)
 - external courses creation
 - resources planification assistant
@@ -24,8 +24,7 @@
 - partial payments / installments -> import afc2 table !
 - scheduled tasks monitoring (last execution date)
 
-
-=== thoughts / maybe / later
+## Maybe/later
 
 * Is enrollment status necessary? We could simply check if an invoice exists...
 
