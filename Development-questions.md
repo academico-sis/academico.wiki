@@ -5,9 +5,9 @@
 
 ### Questions
 
-* APP ORGANIZATION: namespaces, routes, DB structure...
+* APP ORGANIZATION: namespaces, routes, DB structure, naming conventions...
 
-* SECURITY & RELIABILITY of the enrollment and invoicing processes. How to improve code quality to reduce the probability for errors or bugs to occur, and/or better track them?
+* SECURITY & RELIABILITY. How to improve code quality to reduce the probability for errors or bugs to occur, and/or better track them? How robust are the enrollment and invoicing processes?
 
 * I chose to use one single users table. However, I wonder if it would make more sense to have separate models: User, Teacher, Student.
 
