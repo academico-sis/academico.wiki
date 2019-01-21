@@ -1,10 +1,10 @@
 # Course-related models
-## `Campus`
-This model is not yet fully used. We need it to make the difference between internal courses (ID=1) and external courses (ID=2).
 
 ## `Period`
 A period is, for instance, a trimester. It belongs to a year: this allows us to compute reports with annual totals.
 
+## `Campus` and `Room`
+This model is not yet fully used. We need it to make the difference between internal courses (ID=1) and external courses (ID=2).
 ## `Course` and `CourseTime`
 The course core information is defined through its relations with other models: a course belongs to a `campus`, a `level`, a teacher (`User`), a `room`, a `rhythm` (= the course _category_) and a `period`.
 
@@ -26,6 +26,9 @@ A `Grade` model represents an individual grade obtained by a student. It belongs
 
 ## `GradeType`
 For instance: oral interaction, grammar, final exam, etc. A `GradeType` will be attached to a course. In this case, it will appear in the grades list, for the teacher to enter the grade of each student.
+
+## `Result`
+The `Result` model stores the final decision for an enrollment. It links a `ResultType` (passed, failed, etc) to an enrollment. A `Comment` model can be attached to the `Result` model.
 
 # Course management models
 ## `Attendance`
@@ -59,6 +62,9 @@ The `PreInvoice` hasMany `PreInvoiceDetail` models, which represent all the prod
 ## `Leave`
 Represents the teacher holidays or other leaves (`LeaveType` models)
 
+## `RemoteEvent`
+The application counts the number of hours taught by each teacher, using the dates provided on the `Event` models. We amy also want to count hours without a specific date/time: we can store these hours as `RemoteEvent` models.
+
 # The `User` model
 The User model represent students, teachers and admins alike. Roles and permissions allow us to filter users and to redirect them to the appropriate routes in the app.
 ## `UserData`
@@ -67,3 +73,4 @@ A student may have additional contacts attached to their profile. Since we don't
 ## PhoneNumber
 A user may have several phone numbers. The same model is also used for additional contacts, which is the reason why we use a polymorphic relation in this model.
 
+## 
