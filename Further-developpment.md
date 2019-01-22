@@ -6,8 +6,6 @@
 * Moodle login
 * Translate all emails
 * Improve enrollment / available courses list (filters) + write tests
-* migrate Gitlab issues
-* v1
 
 ## Then
 * mailerlite sync
