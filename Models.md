@@ -49,6 +49,8 @@ We use a unique table to store all types of comments. Polymorphic relations allo
 ## `Enrollment`
 An enrollment links a student to a course. By default, it is created with the `EnrollmentStatusType` "pending" (id=1) and later modified when the course is paid by the user.
 
+![](https://imgur.com/a/bGfTH1P)
+
 ## `Cart`
 A `Cart` model is created when a user purchases a new course. The enrollment is created with a 'pending' status. When the user pays the enrollment, we add the enrollment to their "cart", very much like a shopping cart in an e-commerce application. A `Cart` model represents a product. If the user purchases two courses, we create two `Cart` models.
 To complete the order, we change the enrollments' status to `paid` and we clear the user cart.
