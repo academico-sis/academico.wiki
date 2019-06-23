@@ -13,6 +13,5 @@ PHPUnit tests will, with the default config, require php-sqlite
 * `composer update`
 * `php artisan key:generate`
 * `npm install`
-* `php artisan vendor:publish --provider="Backpack\Base\BaseServiceProvider"`
-* `npm run dev`
+* `npm run prod`
 * `php artisan migrate`
