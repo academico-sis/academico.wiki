@@ -26,13 +26,15 @@ Compile the assets:
 * `npm install`
 * `npm run prod`
 
-## Run the server
+## Run the application
 * `php artisan serve`
 
 If all went well, you should be able to open the application in your browser at `http://127.0.0.1:8000`
 
 Login using username `admin@academico.site` and password `secret`
 
+## Set up in production
+
 You need to install a webserver according to the Laravel documentation when you're ready to move the application to production
 
-Some features will also require a queue worker
+Some features will also require a queue worker.
