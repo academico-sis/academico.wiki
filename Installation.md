@@ -5,7 +5,7 @@ See https://laravel.com/docs/installation#server-requirements
 
 PHPUnit tests will, with the default config, require php-sqlite
 
-## Installation steps
+## Download and install the code
 * `git clone` (you may also [download an archive](https://github.com/laxsmi/academico/releases) from the releases tab)
 
 Copy `.env.example` to `.env` and  edit the file with your database settings
@@ -13,13 +13,19 @@ Copy `.env.example` to `.env` and  edit the file with your database settings
 * `php artisan key:generate`
 
 * `composer install`
-* `npm install`
-* `npm run prod`
+
+
+## Setup database
 
 It is currently not possible to migrate the database from scratch. Please [download this empty schema](https://drive.google.com/open?id=1YwODFVKkSETrtYOCedNXW7ArA4K4SC3u) and import it. It will also give you some basic DB seeding required for the application to work.
 
 Afterwards, run the latest migrations, if any: `php artisan migrate`
 
+## Vendor files
 Some package files were excluded from Version Control, so you need to publish them:
 * `php artisan vendor:publish --provider="Backpack\CRUD\BackpackServiceProvider" --tag="minimum"`
 * `php artisan vendor:publish --provider="Prologue\Alerts\AlertsServiceProvider"`
+
+Compile the assets:
+* `npm install`
+* `npm run prod`
