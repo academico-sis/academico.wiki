@@ -14,14 +14,10 @@ The following instructions assume that you are somehow familiar with Laravel.
 
 * `composer install`
 
+* `php artisan migrate`
+* `php artisan db:seed`
 
-## Setup database
 
-It is currently **not** possible to migrate the database from scratch. Please [download this empty schema](https://drive.google.com/open?id=1YwODFVKkSETrtYOCedNXW7ArA4K4SC3u) and import it. It will also give you some basic DB seeding required for the application to work.
-
-Afterwards, run this command to ensure you get the latest migrations: `php artisan migrate`
-
-## Vendor files
 Some package files were excluded from Version Control, so you need to publish them:
 * `php artisan vendor:publish --provider="Backpack\CRUD\BackpackServiceProvider" --tag="minimum"`
 * `php artisan vendor:publish --provider="Prologue\Alerts\AlertsServiceProvider"`
@@ -34,3 +30,5 @@ Compile the assets:
 * `php artisan serve`
 
 If all went well, you should be able to open the application in your browser at `http://127.0.0.1:8000`
+
+Login using username `admin@academico.site` and password `secret`
