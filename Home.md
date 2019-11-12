@@ -8,14 +8,11 @@ Academico is a school management application, targeted at small schools. It has 
 * Reports: number of enrollments, etc.
 
 ## Users
-
-La plateforme est accessible à plusieurs types d'utilisateurs :
-* administrateurs
-* secrétaires (gestion des inscriptions)
-* enseignants
-* apprenants
-
-Chaque type d'utilisateur aura accès à différentes fonctions correspondant à son profil. Il est également possible d'accorder (ou non) des permissions spéciales à un utilisateur.
+Users are created and are able to log in according to their role:
+* administrators have full access to every feature
+* secretaries have access to enrolments management, student information and so on
+* teachers have access to features related to their courses and students
+* students
 
 
 ## Technical overview
