@@ -29,3 +29,7 @@ Some package files were excluded from Version Control, so you need to publish th
 Compile the assets:
 * `npm install`
 * `npm run prod`
+
+## Run the server
+`php artisan serve`
+If all went well, you should be able to open the application in your browser at `http://127.0.0.1:8000`
