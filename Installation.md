@@ -2,7 +2,8 @@
 
 ## Requirements
 See https://laravel.com/docs/installation#server-requirements
-These instructions assume that you are somehow familiar with Laravel.
+
+The following instructions assume that you are somehow familiar with Laravel.
 
 ## Download and install the code
 * `git clone` (you may also [download an archive](https://github.com/laxsmi/academico/releases) from the releases tab)
