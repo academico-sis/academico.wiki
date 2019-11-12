@@ -16,9 +16,9 @@ Copy `.env.example` to `.env` and  edit the file with your database settings
 * `npm install`
 * `npm run prod`
 
-* `php artisan migrate`
+It is currently not possible to migrate the database from scratch. Please [download this empty schema](https://drive.google.com/open?id=1YwODFVKkSETrtYOCedNXW7ArA4K4SC3u) and import it. It will also give you some basic DB seeding required for the application to work.
 
-If the step above fails (and it may), [download this empty schema](https://drive.google.com/open?id=1YwODFVKkSETrtYOCedNXW7ArA4K4SC3u) and import it.
+Afterwards, run the latest migrations, if any: `php artisan migrate`
 
 Some package files were excluded from Version Control, so you need to publish them:
 * `php artisan vendor:publish --provider="Backpack\CRUD\BackpackServiceProvider" --tag="minimum"`
