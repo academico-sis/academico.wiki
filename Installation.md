@@ -8,7 +8,7 @@ The following instructions assume that you are somehow familiar with Laravel.
 ## Download and install the code
 * `git clone` (you may also [download an archive](https://github.com/laxsmi/academico/releases) from the releases tab)
 
-Copy `.env.example` to `.env` and  edit the file with your database settings
+* Copy `.env.example` to `.env` and  edit the file with your database settings
 
 * `php artisan key:generate`
 
