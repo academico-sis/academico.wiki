@@ -1,0 +1,1 @@
+This is the technical documentation. For user documentation, see [Gitbook (in French)](https://laxsmi.gitbook.io/academico-docs)
