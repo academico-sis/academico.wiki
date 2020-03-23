@@ -11,9 +11,13 @@ We then check if the user is allowed to perform the operation (gate `enroll-in-c
 By default, the enrollment receives the status of "pending", meaning it is active but not yet paid.
 
 # Billing
+When a client pays for a course, a `PreInvoice` is generated, along with `PreInvoiceDetails` (products). The status of the enrollment is updated.
 
 # Updating an enrollment
 ## Changing courses
+
 ## Changing status
+It is not possible to change the status of an enrollment from _paid_ to _pending_.
 
 # Deleting an enrollment
+When an enrollment is deleted, we use Laravel's soft delete feature to remove it from all queries while keeping it in the database. The only place where the deleted enrollments are visible is in the Enrollment CRUD when ew enable the _withTrashed_ filter
