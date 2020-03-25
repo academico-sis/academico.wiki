@@ -49,16 +49,7 @@ An `Attendance` model belongsTo an `AttendanceType` model (present, absent, late
 We use a unique table to store all types of comments. Polymorphic relations allow us to link each `Comment` model to another model - mainly `Enrollment`, `Grade`, `Result`, `PreInvoice`.
 
 # Enrollments-related models
-## `Enrollment`
-An enrollment links a student to a course. By default, it is created with the `EnrollmentStatusType` "pending" (id=1) and later modified when the course is paid by the user.
-
-![](https://framapic.org/7DSHKcCFX32b/kN65qzu62o2s.png)
-
-## `Cart`
-A `Cart` model is created when a user purchases a new course. The enrollment is created with a 'pending' status. When the user pays the enrollment, we add the enrollment to their "cart", very much like a shopping cart in an e-commerce application. A `Cart` model represents a product. If the user purchases two courses, we create two `Cart` models.
-To complete the order, we change the enrollments' status to `paid` and we clear the user cart.
-
-A `Cart` is defined through a polymorphic relation with different other models: `Enrollment`, `Book`, `Fee`...
+See [the dedicated page](https://github.com/laxsmi/academico/wiki/Enrolment-lifecycle)
 
 ## `Fee`
 A fee will be, for instance, an administrative fee that will be charged to the users in addition to an enrollment.
@@ -82,7 +73,7 @@ The User model represent students, teachers and admins alike. Roles and permissi
 ## Roles
 Users are created and are able to log in according to their role:
 * administrators have full access to every feature
-* secretaries have access to enrolments management, student information and so on
+* secretaries have access to enrollments management, student information and so on
 * teachers have access to features related to their courses and students
 * students
 
