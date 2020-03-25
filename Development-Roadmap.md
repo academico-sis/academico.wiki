@@ -8,7 +8,7 @@ If you are interested, please get in touch and share your thoughts: academico.pl
 Some issues are labeled as `first-good-issue` and/or `up-for-grabs`: feel free to have a look and post a comment if you'd like to receive some guidance to fix them! Your contribution will be posted on the main page of the Github repo.
 
 # Development Roadmap
-The next development efforts are organized using issues and milestones: https://github.com/laxsmi/academico/milestones and this board with some new ideas for the future: https://github.com/laxsmi/academico/projects/1
+The next development efforts are organized using issues and milestones: https://github.com/laxsmi/academico/issues
 
 The first efforts should probably aim at testing, refactoring, reorganizing and improving what already exists. The documentation (user and technical) is also a work-in-progress. There are many TODOs left in the code and we have a long list of issues pointing at serious needs for improvement across the code.
 
