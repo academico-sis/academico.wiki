@@ -1,4 +1,6 @@
-# First steps
+# Getting started
+Follow the [installation instructions](https://github.com/laxsmi/academico/wiki/Installation) and feel free to get in touch with Thomas at academico.platform@gmail.com in case you run into any kind of issue.
+
 You've successfully installed the application? Great! Here are a few instructions to help you make the most of your new application.
 
 ## Users
