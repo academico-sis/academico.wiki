@@ -5,7 +5,9 @@ The initial developer is still actively maintaining the code and fixing bugs on 
 
 If you are interested, please get in touch and share your thoughts: academico.platform@gmail.com
 
-Some issues are labeled as `first-good-issue` and/or `up-for-grabs`: feel free to have a look and post a comment if you'd like to receive some guidance to fix them! Your contribution will be posted on the main page of the Github repo.
+Some issues are labeled as `[up-for-grabs](https://github.com/laxsmi/academico/labels/up-for-grabs)` and/or [good-first-issue](https://github.com/laxsmi/academico/labels/good-first-issue): feel free to have a look and post a comment if you'd like to receive some guidance to fix them! Your contribution will be posted on the main page of the Github repo.
+
+In the current stage of the project, an excellent way to contribute and level up your skills is by writing tests. Many of them are incomplete and are listed throughout the issues labeled with "[testing](https://github.com/laxsmi/academico/labels/testing)". Writing tests forces you to understand the code in-depth and helps you acquire an essential skill for any future project :)
 
 # Development Roadmap
 The next development efforts are organized using issues and milestones: https://github.com/laxsmi/academico/issues
