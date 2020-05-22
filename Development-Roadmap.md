@@ -3,9 +3,9 @@ This project was initially developed to address the needs of one specific school
 
 The initial developer is still actively maintaining the code and fixing bugs on his spare time, however, the project would greatly benefit from new contributors. Contributing to this project is also a great way to train your developer skills.
 
-If you are interested, please get in touch and share your thoughts: academico.platform@gmail.com
+If you are interested, please feel free to have a look at the issues labeled as [up-for-grabs](https://github.com/laxsmi/academico/labels/up-for-grabs) and/or [good-first-issue](https://github.com/laxsmi/academico/labels/good-first-issue)
 
-Some issues are labeled as [up-for-grabs](https://github.com/laxsmi/academico/labels/up-for-grabs) and/or [good-first-issue](https://github.com/laxsmi/academico/labels/good-first-issue): feel free to have a look and post a comment if you'd like to receive some guidance to fix them! Your contribution will be posted on the main page of the Github repo.
+You may post a comment if you'd like to receive some guidance to fix them! When your PR is merged, you will be credited on the first page of this repository.
 
 In the current stage of the project, an excellent way to contribute and level up your skills is by writing tests. Many of them are incomplete and are listed throughout the issues labeled with "[testing](https://github.com/laxsmi/academico/labels/testing)". Writing tests forces you to understand the code in-depth and helps you acquire an essential skill for any future project :)
 
