@@ -1,5 +1,5 @@
 ## Requirements
-See https://laravel.com/docs/6.x/installation#server-requirements
+See https://laravel.com/docs/8.x/installation#server-requirements
 
 The following instructions assume that you are somehow familiar with Laravel.
 
