@@ -1,10 +1,8 @@
 ## Requirements
 See https://laravel.com/docs/8.x/installation#server-requirements
 
-You will also need the following PHP extensions that are required by some composer dependencies:
+You will also need the following PHP extensions:
 `php-gd php-zip php-curl php-imagick`
-
-**This project relies on PHP 8.0**. If you're running an earlier PHP version, please update otherwise you will run into some errors at some point. Even though the codebase should work on PHP 7.3 or 7.4, some methods depend on PHP 8.0 new features.
 
 ## Download and install the code
 * `git clone https://github.com/academico-sis/academico.git`
