@@ -19,7 +19,7 @@ The last command will fill the database with some default data you **need** befo
 
 If all went well, you should be able to open the application in your browser at `http://127.0.0.1:8000`
 
-Login using username `admin@academico.site` and password `secret`
+Login using username `admin` and password `secret`
 
 ## Set up in production
 You need to install a webserver according to the Laravel documentation when you're ready to move the application to production. Some features will also require a queue worker.
